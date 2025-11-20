@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+		<meta name="color-scheme" content="light"/>
+		<link rel="stylesheet" href="styles.css" type="text/css" media="all"/>
+		<title>Kevin Suñer</title>
+		
+		<style>
+			@font-face {
+				font-family: MartianMonoVF;
+				font-display: swap;
+				src: url('MartianMonoVF.woff2') format('woff2');
+				font-weight: 100 800;
+				font-stretch: 75% 112.5%;
+			}
+			
+			:root {
+				--primary-color: #111111;
+				--secondary-color: #AAAAAA;
+				--link-color: #0074D9;
+			}
+			
+			body {
+				font-family: MartianMonoVF;
+				padding: 0 20vw 0 20vw;
+			}
+			
+			.header {
+				display: flex;
+			}
+			
+			.header img {
+				width: auto;
+				height: 4em;
+				margin: 1em 0 0 0;
+			}
+			
+			.header menu {
+				list-style-type: none;
+				margin: 1em 0 0 auto;
+				padding: 0;
+			}
+			
+			.header menu li {
+				text-decoration: underline;
+				text-align: right;
+				padding: 0 0 1em 0;
+			}
+			
+			.header menu li:last-child {
+				padding: 0;
+			}
+			
+			.header menu li a,
+			.header menu li a:link,
+			.header menu li a:visited {
+				color: var(--primary-color);
+			}
+			
+			.header menu li a:hover,
+			.header menu li a:active {
+				color: var(--link-color);
+			}
+			
+			.posts {
+				margin: 4em 0 0 0;
+			}
+			
+			.posts table {
+				width: 100%;
+			}
+			
+			.posts table td {
+				padding: 0 0 1em 0;
+			}
+
+			.posts table tr:last-child td:last-child,
+			.posts table tr:last-child td:nth-last-child(2) {
+				padding: 0;
+			}
+			
+			.posts table tr small {
+				color: var(--secondary-color);
+			}
+			
+			.posts table td a,
+			.posts table td a:link,
+			.posts table td a:visited {
+				color: var(--primary-color);
+			}
+			
+			.posts table td a:hover,
+			.posts table td a:active {
+				color: var(--link-color);
+			}
+		</style>
+	</head>
+	<body>
+		<section class="header">
+			<a href="#"><img src="icon.png"/></a>
+			<menu>
+				<li><a href="#">ABOUT</a></li>
+				<li><a href="#">PROJECTS</a></li>
+				<li><a href="#">PHOTOGRAPHY</a></li>
+				<li><a href="#">TWITTER</a></li>
+				<li><a href="#">GITHUB</a></li>
+				<li><a href="#">RSS</a></li>
+			</menu>
+		</section>
+		
+		<section class="posts">
+			<h2>RECENT POSTS</h2>
+			<table>
+				<tr>
+					<td><small>OCT 22 2025</small></td>
+					<td><a href="#">THE "IMP GUYS" WOULD NOT BE HAPPY</a></td>
+				</tr>
+				<tr>
+					<td><small>SEP 17 2025</small></td>
+					<td><a href="#">BEING A GENERALIST ROCKS</a></td>
+				</tr>
+				<tr>
+					<td><small>SEP 06 2024</small></td>
+					<td><a href="#">IF EVERYTHING IS A PRIORITY, NOTHING IS</a></td>
+				</tr>
+				<tr>
+					<td><small>AUG 26 2024</small></td>
+					<td><a href="#">A JOB WITHOUT A PURPOSE KILLS A MAN'S SOUL</a></td>
+				</tr>
+				<tr>
+					<td><small>AUG 21 2024</small></td>
+					<td><a href="#">THE SIDE EFFECTS OF NOT HAVING A CLEAR SEPARATION</a></td>
+				</tr>
+				<tr>
+					<td><small>MAR 28 2022</small></td>
+					<td><a href="#">AN EFFECTIVE WAY TO REFINE YOUR CODING SKILLS</a></td>
+				</tr>
+				<tr>
+					<td><small>JAN 19 2022</small></td>
+					<td><a href="#">MY TAKE ON OPEN SOURCE</a></td>
+				</tr>
+				<tr>
+					<td><small>DEC 22 2022</small></td>
+					<td><a href="#">AN ARTISAN SOMETIMES MAKES HIS TOOLS</a></td>
+				</tr>
+			</table>
+		</section>
+	</body>
+</html>
