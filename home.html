@@ -24,7 +24,7 @@
 			
 			body {
 				font-family: MartianMonoVF;
-				padding: 0 20vw 0 20vw;
+				padding: 0 5vw 0 5vw;
 			}
 			
 			.header {
@@ -68,37 +68,54 @@
 				margin: 4em 0 0 0;
 			}
 			
-			.posts table {
-				width: 100%;
+			.projects {
+				margin: 3em 0 0 0;
 			}
 			
-			.posts table td {
+			.list div {
+				display: flex;
+				align-items: center;
 				padding: 0 0 1em 0;
 			}
-
-			.posts table tr:last-child td:last-child,
-			.posts table tr:last-child td:nth-last-child(2) {
+			
+			.list div:last-child {
 				padding: 0;
 			}
 			
-			.posts table tr small {
+			.list div small {
+				margin: 0 2em 0 0;
 				color: var(--secondary-color);
 			}
 			
-			.posts table td a,
-			.posts table td a:link,
-			.posts table td a:visited {
+			.list div a,
+			.list div a:link,
+			.list div td a:visited {
 				color: var(--primary-color);
 			}
 			
-			.posts table td a:hover,
-			.posts table td a:active {
+			.list div a:hover,
+			.list div a:active {
 				color: var(--link-color);
+			}
+			
+			@media only screen and (max-width: 800px) {				
+				.list div {
+					flex-direction: column;
+					align-items: start;
+				}
+				
+				.list div:last-child {
+					padding: 0;
+				}
+				
+				.list div small {
+					margin: 0 0 1em 0;
+				}
 			}
 		</style>
 	</head>
 	<body>
-		<section class="header">
+		<header class="header">
 			<a href="#"><img src="icon.png"/></a>
 			<menu>
 				<li><a href="#">ABOUT</a></li>
@@ -108,44 +125,145 @@
 				<li><a href="#">GITHUB</a></li>
 				<li><a href="#">RSS</a></li>
 			</menu>
+		</header>
+		
+		<section class="posts list">
+			<h2>RECENT POSTS</h2>
+			<div>
+				<small>OCT 22 2025</small>
+				<a href="#">THE "IMP GUYS" WOULD NOT BE HAPPY</a>
+			</div>
+			<div>
+				<small>SEP 17 2025</small>
+				<a href="#">BEING A GENERALIST ROCKS</a>
+			</div>
+			<div>
+				<small>SEP 06 2024</small>
+				<a href="#">IF EVERYTHING IS A PRIORITY, NOTHING IS</a>
+			</div>
+			<div>
+				<small>AUG 26 2024</small>
+				<a href="#">A JOB WITHOUT A PURPOSE KILLS A MAN'S SOUL</a>
+			</div>
+			<div>
+				<small>AUG 21 2024</small>
+				<a href="#">THE SIDE EFFECTS OF NOT HAVING A CLEAR SEPARATION</a>
+			</div>
+			<div>
+				<small>MAR 28 2022</small>
+				<a href="#">AN EFFECTIVE WAY TO REFINE YOUR CODING SKILLS</a>
+			</div>
+			<div>
+				<small>JAN 19 2022</small>
+				<a href="#">MY TAKE ON OPEN SOURCE</a>
+			</div>
+			<div>
+				<small>DEC 22 2022</small>
+				<a href="#">AN ARTISAN SOMETIMES MAKES HIS TOOLS</a>
+			</div>
 		</section>
 		
-		<section class="posts">
-			<h2>RECENT POSTS</h2>
+		<section class="projects list">
+			<h2>HANDMADE SOFTWARE</h2>
+			<div>
+				<small>MAY 10 2025</small>
+				<a href="#">SIMPLE HTTP/1.1 CLIENT WRITTEN IN ODIN</a>
+			</div>
+			<div>
+				<small>FEB 15 2025</small>
+				<a href="#">3D MODEL VIEWER WITH WEBGPU</a>
+			</div>
+			<div>
+				<small>JUL 13 2024</small>
+				<a href="#">CLI TOOL TO WRITE BETTER GIT COMMITS</a>
+			</div>
+			<div>
+				<small>MAY 28 2024</small>
+				<a href="#">GOLANG PLAYGROUND FOR THE TERMINAL</a>
+			</div>
+			<div>
+				<small>DEC 23 2023</small>
+				<a href="#">BOILERPLATE TO BUILD FULL-STACK APPS WITH GOLANG</a>
+			</div>
+			<div>
+				<small>DEC 18 2023</small>
+				<a href="#">TEXT EDITOR BUILT FOLLOWING SNAPTOKEN'S BOOKLET</a>
+			</div>
+			<div>
+				<small>OCT 03 2023</small>
+				<a href="#">GOLANG PLAYGROUND FOR THE DESKTOP</a>
+			</div>
+			<div>
+				<small>OCT 01 2023</small>
+				<a href="#">YET ANOTHER STATIC SITE GENERATOR</a>
+			</div>
+		</section>
+		
+		<section class="books table">
+			<h2>GOOD READS</h2>
+			<p><small><i><b>NOTE:</b> ISBN'S CORRESPOND TO THE EDITIONS I'VE READ.</i></small></p>
 			<table>
 				<tr>
-					<td><small>OCT 22 2025</small></td>
-					<td><a href="#">THE "IMP GUYS" WOULD NOT BE HAPPY</a></td>
+					<td style="width: 17.5%"><small>9788472097308</small></td>
+					<td>ECONOMICS IN ONE LESSON</td>
 				</tr>
 				<tr>
-					<td><small>SEP 17 2025</small></td>
-					<td><a href="#">BEING A GENERALIST ROCKS</a></td>
+					<td><small>9788408233114</small></td>
+					<td>12 RULES FOR LIFE</td>
 				</tr>
 				<tr>
-					<td><small>SEP 06 2024</small></td>
-					<td><a href="#">IF EVERYTHING IS A PRIORITY, NOTHING IS</a></td>
+					<td><small>9788493914523</small></td>
+					<td>CREATIVITY, INC.</td>
 				</tr>
 				<tr>
-					<td><small>AUG 26 2024</small></td>
-					<td><a href="#">A JOB WITHOUT A PURPOSE KILLS A MAN'S SOUL</a></td>
+					<td><small>9788499928364</small></td>
+					<td>THE FUTURE OF HUMANITY</td>
 				</tr>
 				<tr>
-					<td><small>AUG 21 2024</small></td>
-					<td><a href="#">THE SIDE EFFECTS OF NOT HAVING A CLEAR SEPARATION</a></td>
+					<td><small>9788430619627</small></td>
+					<td>LIFE 3.0</td>
 				</tr>
 				<tr>
-					<td><small>MAR 28 2022</small></td>
-					<td><a href="#">AN EFFECTIVE WAY TO REFINE YOUR CODING SKILLS</a></td>
+					<td><small>9788434435674</small></td>
+					<td>MAPS OF MEANING</td>
 				</tr>
 				<tr>
-					<td><small>JAN 19 2022</small></td>
-					<td><a href="#">MY TAKE ON OPEN SOURCE</a></td>
+					<td><small>9780060891541</small></td>
+					<td>ON WRITING WELL</td>
 				</tr>
 				<tr>
-					<td><small>DEC 22 2022</small></td>
-					<td><a href="#">AN ARTISAN SOMETIMES MAKES HIS TOOLS</a></td>
+					<td><small>9788482987408</small></td>
+					<td>COSMOS</td>
+				</tr>
+				<tr>
+					<td><small>9781328915344</small></td>
+					<td>BLITZED</td>
+				</tr>
+				<tr>
+					<td><small>9780684832678</small></td>
+					<td>WHERE WIZARDS STAY UP LATE</td>
+				</tr>
+				<tr>
+					<td><small>9788445017210</small></td>
+					<td>THE HOBBIT</td>
+				</tr>
+				<tr>
+					<td><small>9788499890944</small></td>
+					<td>NINETEEN EIGHTY-FOUR</td>
+				</tr>
+				<tr>
+					<td><small>9781846041242</small></td>
+					<td>MAN'S SEARCH FOR MEANING</td>
+				</tr>
+				<tr>
+					<td><small>9788412779912</small></td>
+					<td>THE DESIGN OF EVERYDAY THINGS</td>
 				</tr>
 			</table>
 		</section>
+		
+		<footer style="padding: 4em 0 2em 0;">
+			<small>© 2025 KEVIN SUÑER</small>
+		</footer>
 	</body>
 </html>
